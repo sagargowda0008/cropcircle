@@ -54,7 +54,7 @@ export const RESIDUE_REUSE_APPLICATIONS: Record<
     'Biomass energy',
     'Compost and organic inputs',
   ],
-  'mustard-stalks': [
+  'coconut-shell': [
     'Biomass energy',
     'Industrial raw materials',
   ],

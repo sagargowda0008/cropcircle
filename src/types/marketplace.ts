@@ -8,7 +8,7 @@ export type WasteCategoryId =
   | 'corn-stover'
   | 'sugarcane-bagasse'
   | 'sugarcane-trash'
-  | 'mustard-stalks'
+  | 'coconut-shell'
   | 'cotton-stalks'
   | 'coconut-husk'
   | 'arecanut-husk'

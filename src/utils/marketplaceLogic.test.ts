@@ -37,7 +37,7 @@ test('all core agricultural residue categories are present without restrictions'
     'wheat-straw',
     'corn-stover',
     'sugarcane-bagasse',
-    'mustard-stalks',
+    'coconut-shell',
     'cotton-stalks',
     'other-crop-residues',
   ];
@@ -280,15 +280,15 @@ test('validateBuyerRequirementInput, validateQuoteInquiryInput, matchesAlertRule
 
   const rule: ListingAlertRule = {
     id: 'alert-1',
-    categoryId: 'mustard-stalks',
-    district: 'Vijayapura',
+    categoryId: 'coconut-shell',
+    district: 'Tumakuru',
     minQuantityTons: 10,
     createdAt: '2026-12-12T00:00:00.000Z',
   };
-  const mustardSample = SAMPLE_MARKETPLACE_LISTINGS.find(
-    (l) => l.categoryId === 'mustard-stalks'
+  const coconutShellSample = SAMPLE_MARKETPLACE_LISTINGS.find(
+    (l) => l.categoryId === 'coconut-shell'
   )!;
-  assert.equal(matchesAlertRule(mustardSample, rule), true);
+  assert.equal(matchesAlertRule(coconutShellSample, rule), true);
 
   const users: UserAccount[] = [
     {

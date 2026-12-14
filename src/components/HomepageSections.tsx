@@ -255,7 +255,7 @@ const ADVANTAGES = [
     num: '01',
     title: 'All agricultural residues included',
     detail:
-      'From rice straw, wheat straw, and corn stover to mustard stalks, cotton stalks, bagasse, coconut husk, and other crop residues.',
+      'From rice straw, wheat straw, and corn stover to coconut shells, cotton stalks, bagasse, coconut husk, and other crop residues.',
   },
   {
     num: '02',
@@ -620,7 +620,7 @@ export function HomepageSections({
               </h2>
               <p className="mt-4 text-base leading-relaxed text-[#68766D]">
                 Every major crop residue is openly accessible for listing and discovery—from paddy
-                and wheat straw to mustard stalks, cotton stalks, bagasse, husks, and custom farm
+                and wheat straw to coconut shells, cotton stalks, bagasse, husks, and custom farm
                 by-products.
               </p>
             </div>
